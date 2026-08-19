@@ -1,0 +1,1 @@
+Running this module does not require a very powerful computer configuration.A basic modern computer can run.
